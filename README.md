@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile-header.svg?v=bonsai-v1" alt="Matvey Petukhov, AI Backend Engineer. A pixel bonsai grows in a terminal." width="100%">
+  <img src="https://github.com/Antihype8901/Antihype8901/raw/87e68f44edaf0092ceb3050604c5c72801d41832/profile-header.svg" alt="Matvey Petukhov, AI Backend Engineer. A pixel bonsai grows in a terminal." width="100%">
 </p>
 
 I build the backend behind AI products: agent integrations, retry-safe Go services, and the observability that makes them easier to operate.
