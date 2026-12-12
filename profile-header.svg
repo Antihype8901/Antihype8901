@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="286" viewBox="0 0 960 286">
+  <title>Matvey Petukhov — AI Backend Engineer</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#081320"/><stop offset="1" stop-color="#10263e"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#88bce4" stroke-opacity=".17"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="284" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0H960V286H0Z" fill="url(#background)"/>
+    <path d="M625 0H960V286H625Z" fill="url(#grid)"/>
+    <path d="M625 0V286" stroke="#254764" stroke-opacity=".65"/>
+    <g fill="none" stroke="#63d6f7" stroke-width="2">
+      <path d="M689 145H742L775 102H865M742 145L775 188H865"/>
+      <path d="M775 102V188M865 102V188" stroke-dasharray="4 7" opacity=".45"/>
+    </g>
+    <g fill="#10263e" stroke="#80e4ff" stroke-width="2">
+      <rect x="681" y="137" width="16" height="16" rx="4"/>
+      <circle cx="742" cy="145" r="6"/>
+      <rect x="768" y="95" width="14" height="14" rx="4"/>
+      <rect x="768" y="181" width="14" height="14" rx="4"/>
+      <circle cx="865" cy="102" r="7"/><circle cx="865" cy="188" r="7"/>
+    </g>
+    <g font-family="monospace">
+      <path d="M48 53H72" stroke="#79e3ff" stroke-width="2"/>
+      <text x="84" y="58" fill="#83e4fa" font-size="17" letter-spacing="3">ENGINEERING PROFILE</text>
+      <text x="49" y="209" fill="#c0d7e8" font-size="19">Go / AI agents / distributed systems</text>
+    </g>
+    <g font-family="sans-serif">
+      <text x="45" y="128" fill="#f3f8ff" font-size="53" font-weight="700">Matvey Petukhov</text>
+      <text x="48" y="171" fill="#b9ddf9" font-size="29" font-weight="500">AI Backend Engineer</text>
+    </g>
+    <path d="M48 241H574" stroke="#34526a"/>
+  </g>
+  <rect x="1" y="1" width="958" height="284" rx="22" fill="none" stroke="#264865"/>
+</svg>
